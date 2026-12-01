@@ -1,4 +1,5 @@
 import CatalogUpload from "./CatalogUpload.jsx";
+import EventUpload from "./EventUpload.jsx";
 import "./import.css";
 
 export default function ImportPage({ storeId = "demo" }) {
@@ -16,6 +17,7 @@ export default function ImportPage({ storeId = "demo" }) {
         </div>
         <div className="import-grid">
           <CatalogUpload storeId={storeId} />
+          <EventUpload storeId={storeId} />
         </div>
       </div>
     </section>

@@ -1,0 +1,2 @@
+event_id,shopper_id,product_id,event,timestamp
+EV-0001,shopper-42,SKU-1001,view,2026-10-01T14:30:00-07:00
