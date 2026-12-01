@@ -19,6 +19,7 @@ export default defineConfig({
     proxy: {
       "/recommend": API_TARGET,
       "/health": API_TARGET,
+      "/stores": API_TARGET,
     },
   },
 });

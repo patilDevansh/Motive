@@ -4,6 +4,7 @@ import DiscoverWorkspace from "./components/DiscoverWorkspace.jsx";
 import SystemPage from "./components/SystemPage.jsx";
 import IntentPage from "./components/IntentPage.jsx";
 import TrustPage from "./components/TrustPage.jsx";
+import ImportPage from "./components/ImportPage.jsx";
 import useRecentRequests from "./hooks/useRecentRequests.js";
 import useTheme from "./hooks/useTheme.js";
 import useActiveSection from "./hooks/useActiveSection.js";
@@ -140,6 +141,7 @@ export default function App() {
         <SystemPage />
         <IntentPage />
         <TrustPage latestConstraints={unverifiedFrom(result)} />
+        <ImportPage />
       </main>
 
       <footer className="footer">
