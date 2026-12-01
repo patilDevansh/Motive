@@ -3,6 +3,7 @@ export const NAV = [
   ["system", "System"],
   ["intent", "Intent"],
   ["trust", "Trust"],
+  ["import", "Import"],
 ];
 
 const ENGINE_LABEL = {

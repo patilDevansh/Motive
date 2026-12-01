@@ -1,0 +1,130 @@
+/* Store data import (S2-05, S2-06). Uses the design tokens defined in App.css. */
+
+.import-section {
+  padding: var(--s8) 0;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+.import-intro {
+  max-width: 42rem;
+  margin-bottom: var(--s6);
+}
+.import-intro p {
+  margin-top: var(--s3);
+  color: var(--ink-2);
+}
+.import-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: var(--s5);
+  align-items: start;
+}
+
+.import-card {
+  display: grid;
+  gap: var(--s5);
+  padding: var(--s5);
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-l);
+  box-shadow: var(--shadow-1);
+}
+.import-card-head {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+}
+.import-step {
+  font-size: var(--step--2);
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.import-card-title {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  font-weight: 620;
+  line-height: 1.15;
+}
+.import-card-text {
+  color: var(--ink-2);
+}
+.import-template {
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--accent-text);
+}
+.import-note {
+  padding: var(--s3) var(--s4);
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  background: var(--tint);
+  border-radius: var(--r-m);
+}
+.import-note a,
+.import-hint a {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.import-form {
+  display: grid;
+  justify-items: start;
+}
+.import-file {
+  max-width: 100%;
+  padding: var(--s2);
+  font: inherit;
+  font-size: var(--step--1);
+  background: var(--surface);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--r-m);
+}
+.import-file:disabled {
+  opacity: 0.6;
+}
+.import-submit {
+  margin-top: var(--s4);
+}
+
+.import-outcome:empty {
+  display: none;
+}
+.import-pending {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+.import-success {
+  display: grid;
+  gap: var(--s3);
+  justify-items: start;
+  padding: var(--s4);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--r-m);
+}
+.import-success-text {
+  font-weight: 600;
+}
+.import-rows {
+  display: grid;
+  gap: var(--s1);
+  margin-top: var(--s2);
+  padding-left: var(--s4);
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  list-style: disc;
+}
+.import-row-loc {
+  font-weight: 600;
+  color: var(--ink);
+}
+.import-more {
+  font-size: var(--step--1);
+  color: var(--muted);
+}
+.import-hint {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
