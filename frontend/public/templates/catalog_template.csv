@@ -1,0 +1,2 @@
+product_id,name,category,price,currency,available,url
+SKU-1001,Trail running shoe,Footwear,89.00,USD,true,https://example.com/products/sku-1001
